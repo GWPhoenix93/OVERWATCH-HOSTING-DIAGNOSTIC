@@ -3,7 +3,7 @@ import signal
 import sys
 import time
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 running = True
 
 def stop(signum, frame):
